@@ -56,6 +56,7 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 .lv{font-style:normal;font-size:13px;font-weight:700;color:#fff;border-radius:4px;padding:2px 7px}.lv.b{background:#187a3d}.lv.m{background:#c22c10}.lv.h{background:#101b3b;outline:1px solid var(--line)}
 .sl{height:6px;background:var(--soft);border-radius:3px}.sl span{display:block;height:6px;background:var(--link);border-radius:3px}.off{color:var(--sub)}
 .fac svg{display:block;width:100%;max-width:420px}.t1{font:700 15px "IBM Plex Sans KR",sans-serif}.t2{font:500 13px "IBM Plex Sans KR",sans-serif}
+.pl{display:inline-block;border-radius:99px;padding:2px 12px;font-weight:700;font-size:14px;white-space:nowrap}.pl.y{background:light-dark(#d5f2df,#17452a);color:light-dark(#126332,#a5ebbd)}.pl.q{background:light-dark(#fde5d8,#55301a);color:light-dark(#8f3a0c,#ffc9a8)}.op td{vertical-align:middle}.op .lv{margin-right:4px}
 .bd{display:inline-block;font-size:12px;line-height:1.5;font-weight:700;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin:4px 4px 0 0;color:var(--sub)}.bd.ok{color:light-dark(#187a3d,#7fd69b)}.bd.cf,.bd.off{color:var(--red)}.bd.unk{color:light-dark(#8a5200,#ffc46b)}
 @media(max-width:480px){table{font-size:14px}}
 </style>
@@ -126,6 +127,9 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 </section>
 
 <section id="t-course" hidden>
+<h2>안누프리 코스 열림</h2><p class="s">주간은 12/11, 야간은 12/10 공식 공지 기준이에요. 실시간이 아니니 당일 현장에서 다시 확인하세요.</p>
+<table class="op"><thead><tr><th>코스</th><th>주간</th><th>야간</th></tr></thead><tbody id="optab"></tbody></table>
+<p><small><a href="https://annupuri.info/news-list/news-detail.php?id=119" target="_blank" rel="noopener">주간 공지</a> · <a href="https://annupuri.info/news-list/news-detail.php?id=73" target="_blank" rel="noopener">야간 공지</a> · 12/30 확인</small></p>
 <h2>가는 길</h2><p class="s">리프트에서 내려 왼쪽인지 오른쪽인지는 현장 표지판과 공식 코스맵을 보세요.</p><div class="cards" id="routesC"></div>
 <h2>코스 고르기</h2><div class="seg" id="cseg"></div><div class="seg" id="cfil"></div>
 <p class="s" id="cnote"></p><div class="lk" id="cmap"></div><ul class="r" id="clist"></ul>
@@ -274,6 +278,7 @@ const C={'안누프리':[['패밀리','b',6,11,580,1,'남편분 첫 코스'],['�
 '하나조노':[['주시프루트','b',7,12,800,1,'곤돌라 중간역에서. 첫 부분은 걸어서'],['망고샐러드','b',7,8,800,0,'제1, 제2리프트로 올라가요'],['렌라쿠','b',10,10,281,0,'홀리데이로 가는 연결로'],['실버드림','m',8,20,2700,0,'길고 완만. 중간에 20° 구간'],['크리스탈가든','m',7,17,1047,0,'위는 넓고 평평, 아래는 좁고 가파름'],['스테어웨이 투 헤븐','m',13,26,1200,0,'제일 넓은 코스'],['패러렐','m',14,20,575,0,''],['스톰핑그라운드','m',16,25,624,0,'점프대가 있는 파크'],['세츠조쿠','m',16,24,257,0,''],['콜리스폴리','m',17,22,550,1,''],['요테이선셋','m',20,29,1238,0,'요테이산 전망. 끝이 가팔라요'],['레전드 오브 신야','h',14,30,896,0,'비압설']]};
 const MP={'안누프리':'https://annupuri.info/gelande/img/gelande_map_ja.pdf','히라후':'https://www.grand-hirafu.jp/datas/files/2026/10/07/983fbe900f181d7ff43696aacb99e3d429827cbc.pdf','하나조노':'https://hanazononiseko.com/en/winter/resort/maps'};
 const AO=['패밀리','파라다이스','주니어','다이내믹','유토피아','시라카바','실버'];
+$('optab').innerHTML=['패밀리','파라다이스','주니어','다이내믹','유토피아','시라카바','실버','파노라마','S자','챔피언','메르헨','챌린지','심설임간'].map(n=>{const c=C['안누프리'].find(x=>x[0]===n);return `<tr><td><i class="lv ${c[1]}">${lv[c[1]]}</i> <b>${n}</b></td><td><span class="pl ${AO.includes(n)?'y':'q'}">${AO.includes(n)?'개방 공지':'개방 미확인'}</span></td><td>${c[5]?'<b>가능</b>':n==='다이내믹'?'미확인':'<span class="off">불가</span>'}</td></tr>`}).join('');
 const drawC=()=>{const h=ca==='히라후';
 $('cseg').innerHTML=Object.keys(C).map(k=>`<button type="button" data-ca="${k}" aria-pressed="${k===ca}">${k}</button>`).join('');
 $('cfil').innerHTML=[['all','전체'],['b','초급'],['m','중급'],['h','상급'],...(h?[]:[['n','야간']])].map(([k,t])=>`<button type="button" data-cf="${k}" aria-pressed="${k===cf}">${t}</button>`).join('');
