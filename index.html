@@ -58,6 +58,7 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 .fac svg{display:block;width:100%;max-width:420px}.t1{font:700 15px "IBM Plex Sans KR",sans-serif}.t2{font:500 13px "IBM Plex Sans KR",sans-serif}
 .pl{display:inline-block;border-radius:99px;padding:2px 12px;font-weight:700;font-size:14px;white-space:nowrap}.pl.y{background:light-dark(#d5f2df,#17452a);color:light-dark(#126332,#a5ebbd)}.pl.q{background:light-dark(#fde5d8,#55301a);color:light-dark(#8f3a0c,#ffc9a8)}.op td{vertical-align:middle}.op .lv{margin-right:4px}
 .bd{display:inline-block;font-size:12px;line-height:1.5;font-weight:700;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin:4px 4px 0 0;color:var(--sub)}.bd.ok{color:light-dark(#187a3d,#7fd69b)}.bd.cf,.bd.off{color:var(--red)}.bd.unk{color:light-dark(#8a5200,#ffc46b)}
+.lt td:last-child,.lt th:last-child{white-space:nowrap}.row>b{white-space:nowrap;flex:none}.dh{margin:4px 0}.dh td{padding:6px 8px 6px 0;font-size:15px}.dh td:first-child{width:52px}.dh td:last-child{width:148px}.dh .bd{margin-top:2px}
 @media(max-width:480px){table{font-size:14px}}
 </style>
 </head><body>
@@ -82,8 +83,10 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 <div class="warn"><strong>최우선: 렌트카가 휴무로 나와요</strong><p>일본 예약 사이트 자란과 라쿠텐 모두 신치토세공항점이 <b>12/30~1/3 휴무</b>예요. Trip.com 바우처는 10:00~15:00 영업이라 서로 달라요. 예약은 그대로 두고, 예약 고객은 따로 받는지 확답을 받으세요.</p><p><b>물어볼 것:</b> 12/31 12:00 인수, 1/2 10:30 반납, 두 날의 셔틀 운행.</p><div class="lk"><a class="k" href="tel:+81123310574">업체 공식 전화</a><a href="tel:+815017202099">예약 연락처</a><a href="https://r-hts.net/contact/" target="_blank" rel="noopener">문의 폼</a><a href="#move">자세히</a></div></div>
 <div id="alert" class="warn"><strong>기상 경보를 불러오는 중이에요</strong></div><h2>다음 일정</h2><div class="now" id="now"></div>
 <div class="warn"><strong>1/1 폭풍, 눈보라 가능성</strong><p>12/29 예보에서 1/1 홋카이도에 경보급 폭풍과 결항, 도로 통제 가능성이 나왔어요. 1/2도 눈과 강풍이에요.</p>
-<h3>1/1 아침 7시에 이렇게 정해요</h3><table><tbody><tr><td><b>도로 통제, 폭풍</b></td><td>스키 없이 바로 삿포로로. 통제 중이면 출발하지 말고 기다리기</td></tr><tr><td><b>곤돌라 멈춤</b></td><td>점보 제1쿼드가 돌면 초급 코스만 같이</td></tr><tr><td><b>곤돌라 운행, 하늘 보임</b></td><td>같이 스키 → 고수만 유토피아. 스키 없이 전망만 보는 건 매표소에서 된다고 하면</td></tr></tbody></table><p><b>도로 통제가 없고 안전한 운행이 가능한 경우 늦어도 11:30까지 삿포로로 출발.</b> 폭풍설, 시야 불량, 도로 통제 시 무리하게 출발하지 않고 안전 확보 후 이동.</p>
-<div class="lk"><a class="k" href="#ski">날씨와 리프트</a><a href="https://www.google.com/search?q=%E5%8C%97%E6%B5%B7%E9%81%93%20%E9%81%93%E8%B7%AF%E6%83%85%E5%A0%B1%20%E9%80%9A%E8%A1%8C%E6%AD%A2%E3%82%81%20%E5%9B%BD%E9%81%93230%E5%8F%B7%20%E5%9B%BD%E9%81%93276%E5%8F%B7" target="_blank" rel="noopener">도로 통제 검색</a></div></div>
+<h3>1/1 아침, 두 가지를 따로 판단해요</h3>
+<p><b>1. 도로: 삿포로로 움직여도 되나</b></p><table><tbody><tr><td><b>통제 중</b></td><td>이동하지 않기. 통제가 풀리고 안전이 확인된 뒤 출발</td></tr><tr><td><b>폭풍설, 시야 불량</b></td><td>통제가 없어도 출발하지 않고 호텔에서 기다리기</td></tr><tr><td><b>통제 없음, 안전</b></td><td>늦어도 11:30까지 출발</td></tr></tbody></table>
+<p><b>2. 스키장: 오늘 탈 수 있나</b></p><table><tbody><tr><td><b>리프트 모두 멈춤</b></td><td>스키는 쉬기. 삿포로 출발은 1번 기준으로 따로 판단</td></tr><tr><td><b>곤돌라만 멈춤</b></td><td>점보 제1쿼드가 돌면 초급 코스만 같이</td></tr><tr><td><b>곤돌라 운행, 하늘 보임</b></td><td>같이 스키 → 고수만 유토피아. 스키 없이 전망만 보는 건 매표소에서 된다고 하면</td></tr></tbody></table>
+<p>스키장까지 가는 길도 1번 기준으로 먼저 보세요. 체크아웃 시각 12:00까지 못 떠나면 호텔101에 더 머물 수 있는지 묻고, 더 놋에 늦는다고 연락하세요.</p><div class="lk"><a class="k" href="#ski">날씨와 리프트</a><a href="https://translate.google.com/translate?sl=ja&amp;tl=ko&amp;u=https%3A%2F%2Fwww.road-info-prvs.mlit.go.jp%2Froadinfo%2F" target="_blank" rel="noopener">도로 통제 한국어</a></div></div>
 <div class="warn"><strong>출발 전에 꼭 해결할 것</strong><div id="urgent"></div></div>
 <h2>예약</h2><ul class="r" id="book"></ul>
 </section>
@@ -95,9 +98,10 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 <p>히라후는 하늘이 아주 맑고 바람이 없을 때만 가는 예비예요. 안누프리도 바람이 세면 멈춰요.</p>
 <h2>니세코 날씨</h2><div id="wx"><p class="s">날씨를 불러오는 중이에요.</p></div>
 <div class="lk"><a class="k" href="https://weathernews.jp/onebox/tenki/hokkaido/01395/" target="_blank" rel="noopener">최신 예보</a><a href="https://translate.google.com/translate?sl=ja&amp;tl=ko&amp;u=https%3A%2F%2Ftenki.jp%2Fleisure%2F1%2F2%2F12%2F68930%2F10days.html" target="_blank" rel="noopener">10일 예보 한국어</a></div>
-<h2>리프트 실시간 상태</h2>
-<div id="live"><p class="s">저장된 상황을 불러오는 중이에요. 바로 보려면 아래 버튼을 누르세요.</p></div>
-<p class="s">약 30분마다 공식 페이지를 읽어요. 바람과 눈으로 갑자기 바뀔 수 있어요. 리프트가 움직여도 연결된 코스가 모두 열린 건 아니에요.</p>
+<h2>리프트 운행 상태</h2>
+<div id="live" class="lt"><p class="s">저장된 상황을 불러오는 중이에요. 바로 보려면 아래 버튼을 누르세요.</p></div>
+<p class="s">약 30분마다 공식 페이지를 읽어요. "운행 중"은 공식 페이지에 그렇게 나올 때만 표시해요. 영업시간만 보고 판단하지 않아요.</p>
+<h2>슬로프 개방 상태</h2><p class="s">리프트가 움직여도 코스는 닫혀 있을 수 있어서 따로 보여줘요.</p><div id="slope"></div><div class="lk"><a class="k" href="#course">코스별로 보기</a></div>
 <ul class="r" id="skilinks"></ul>
 <h2>표 사는 곳</h2>
 <div class="two"><div><h3>안누프리</h3><div class="fac" id="mapA"></div><p>현장 구매는 <b>곤돌라역 매표소</b>. 온라인으로 샀으면 곤돌라역이나 누크의 발권기에서 카드로 바꿔요.</p><div class="lk"><a class="k" href="https://annupuri.bookfast.jp/public/landing/ja/shop.html" target="_blank" rel="noopener">온라인 구매</a><a href="https://annupuri.info/facility/" target="_blank" rel="noopener">공식 시설 안내</a></div></div>
@@ -122,7 +126,7 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 <p><span class="bd ok">공식 확인</span><span class="bd">기상에 따라 변경 가능</span> <small><a href="https://annupuri.info/lift-tickets/" target="_blank" rel="noopener">안누프리 요금</a> · <a href="https://annupuri.info/news-list/news-detail.php?id=125" target="_blank" rel="noopener">12/31 야간</a> · <a href="https://www.grand-hirafu.jp/snow/activities/sightseeing-gondola/" target="_blank" rel="noopener">히라후 관광 곤돌라</a> · 12/30 확인</small></p>
 <h2>1/1 새해 특별 곤돌라 (선택)</h2><p>안누프리 곤돌라가 <b>07:20~08:20</b>에 따로 운행해요. 전용권 <b>¥2,000</b>이 있어야 타요.</p>
 <table><tbody><tr><th>07:00</th><td>특별권 판매 시작. 곤돌라역 야외 창구, 줄 선 본인 것만</td></tr><tr><th>08:10</th><td>일반 리프트권 판매 시작</td></tr><tr><th>08:30</th><td>일반 곤돌라 운행 시작</td></tr></tbody></table>
-<p>우리 일정은 일반 리프트권이 기본이에요. 스키를 타고 내려오는 행사라 남편분에게는 안 맞아요.</p>
+<p>기본 일정은 일반 리프트권이고 08:00 도착이라 이건 못 타요. 타려면 <a href="#plan">일정 탭의 조기 출발 일정</a>을 따르세요. 날씨와 실제 운행을 보고 정해요. 스키를 타고 내려오는 행사라 남편분에게는 안 맞아요.</p>
 <p><span class="bd ok">공식 확인</span><span class="bd">기상에 따라 변경 가능</span> <small><a href="https://annupuri.info/news-list/news-detail.php?id=76" target="_blank" rel="noopener">공식 공지</a> · 12/30 확인</small></p>
 </section>
 
@@ -154,7 +158,7 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 <p><b>Hokkaido Travel Car Rental 신치토세공항점</b><br>토요타 아쿠아급, 사륜 하이브리드. 바우처 영업시간 10:00~15:00.<br>업체 공식 전화 <a href="tel:+81123310574">+81-123-31-0574</a><br>예약 연락처 <a href="tel:+815017202099">+81-50-1720-2099</a></p>
 <div class="warn"><strong>12/30~1/3 휴무 표시와 충돌</strong><p>자란과 라쿠텐에는 휴무로, Trip.com 바우처에는 영업으로 나와요. 업체 홈페이지에는 연휴 안내가 없어요. 아래 일정은 예약대로 받을 수 있을 때 기준이에요.</p><p>12/31 인수, 1/2 반납, 두 날의 셔틀을 모두 확인하세요.</p><p><span class="bd cf">출처 간 정보 충돌</span> <small><a href="https://www.jalan.net/rentacar/search/010000/LRG_012900/SML_012911/SHOP_5109/" target="_blank" rel="noopener">자란</a> · <a href="https://cars.travel.rakuten.co.jp/cars/rcf130a.do?eid=14081" target="_blank" rel="noopener">라쿠텐</a> · <a href="https://r-hts.net/about" target="_blank" rel="noopener">업체 안내</a> · 12/30 확인</small></p></div>
 <div class="two"><div><h3>인수 12/31 12:00</h3><ul class="r"><li>착륙하면 바로 셔틀 신청 폼 제출</li><li>국제선 98번 정류장에서 10~20분 대기</li><li>신청하지 않으면 셔틀이 오지 않아요</li><li>15:00 마감. 비행기가 늦으면 바로 연락</li></ul></div>
-<div><h3>반납 1/2 10:30 목표</h3><ul class="r"><li>계약은 12:00까지. 눈길과 비행기 시간을 생각해 일찍</li><li>반납 전에 치토세 셀프 주유소에서 가득</li><li>도착 전에 영업소로 연락</li><li>셔틀로 공항까지 약 20분</li></ul></div></div>
+<div><h3>반납 1/2 10:30 목표</h3><ul class="r"><li>날씨가 나쁘면 07:30~08:00에 출발. 바우처상 10:00에 열어서, 더 이른 반납은 미리 물어보기</li><li>계약은 12:00까지. 눈길과 비행기 시간을 생각해 일찍</li><li>반납 전에 치토세 셀프 주유소에서 가득</li><li>도착 전에 영업소로 연락</li><li>셔틀로 공항까지 약 20분</li></ul></div></div>
 <div class="lk"><a class="k" href="https://r-hts.net/contact/">셔틀 신청 폼</a><a href="https://r-hts.net/free/bus">승차장 위치</a></div>
 <h2>1/2 반납 전 주유</h2><p>1/1과 1/2에도 24시간 여는 셀프 주유소예요. <b>이름이 비슷한 직원 급유 지점(ENEOS 치토세역앞)은 1/1과 1/2 휴무</b>라 "챌린지(チャレンジ)" 글자를 확인하세요. 휘발유는 레귤러, 빨간 노즐이에요.</p><ul class="r" id="gasl"></ul>
 <h2>길찾기</h2><ul class="r" id="routes"></ul>
@@ -173,8 +177,8 @@ form .w{flex:1 1 180px}form input[type=number]{width:130px}
 <div class="warn"><strong>급할 때</strong><p>구급차와 소방 119, 경찰 110.</p></div></section>
 
 <section id="t-eat" hidden>
-<p class="s">시간 아래 표시를 보세요. "연휴 특별시간 미확인"은 평소 시간만 아는 곳이라 전화로 확인하고 가세요.</p><div id="food"></div>
-<h2>쇼핑</h2><p>1/1은 쉬는 곳이 많아서 <b>낮에 아리오, 밤에 돈키호테, 1/2에 공항</b> 순서가 현실적이에요.</p>
+<p class="s">날짜마다 표시가 달라요. <b>공식 연휴 영업 확정</b>만 믿고 가도 되고, <b>일반 영업시간</b>과 <b>연휴 영업 미확인</b>은 전화로 확인하고 가세요.</p><div id="food"></div>
+<h2>쇼핑</h2><p>1/1은 쉬는 곳이 많아서 <b>낮에 아리오, 밤에 돈키호테, 1/2에 공항</b> 순서가 현실적이에요. 날씨가 나쁘면 쇼핑은 건너뛰고 이동부터 챙기세요.</p>
 <table><thead><tr><th>장소</th><th>1/1</th><th>1/2</th></tr></thead><tbody id="shop"></tbody></table>
 <p>1/2은 09:00에 출발하니 과자 선물은 신치토세공항에서 사세요. 편의점과 돈키호테는 <a href="#near">숙소 근처</a> 탭에 있어요.</p>
 </section>
@@ -196,8 +200,9 @@ const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURICompone
 const dir=(a,b)=>'https://www.google.com/maps/dir/?api=1&travelmode=driving&origin='+encodeURIComponent(a)+'&destination='+encodeURIComponent(b);
 const ko=(u,l)=>'https://translate.google.com/translate?sl='+(l||'ja')+'&tl=ko&u='+encodeURIComponent(u);
 const A=(u,t,k)=>`<a ${k?'class="k" ':''}href="${esc(u)}"${u[0]==='#'?'':' target="_blank" rel="noopener"'}>${t}</a>`;
-const BD={ok:'연말연시 공식 확인',reg:'일반 영업시간',unk:'연휴 특별시간 미확인',cf:'출처 간 정보 충돌',off:'휴무',rq:'공식 안내 있음, 재대조 못 함'},B=k=>k.split(' ').map(x=>`<span class="bd ${x}">${BD[x]}</span>`).join('');
+const BD={ok:'공식 연휴 영업 확정',reg:'일반 영업시간',unk:'연휴 영업 미확인',cf:'출처 간 정보 충돌',off:'휴무'},B=k=>k.split(' ').map(x=>`<span class="bd ${x}">${BD[x]}</span>`).join('');
 const SRC=u=>u?` <small>${A(u,'출처')}${/parco|cocono|hyousetsu|aburiya|suage|hotpepper/.test(u)?'':' · 12/30 확인'}</small>`:'';
+const DT=rows=>`<table class="dh"><tbody>${rows.map(([d,h,st,lo])=>`<tr><td><b>${d}</b></td><td>${h}${lo?`<br><small>마지막 주문 ${lo}</small>`:''}</td><td>${B(st)}</td></tr>`).join('')}</tbody></table>`;
 const LK=(t,u,p,l)=>`<li><b>${t}</b>${p?`<p class="s">${p}</p>`:''}<div class="lk">${A(ko(u,l),'한국어',1)}${A(u,'원문')}</div></li>`;
 
 let f='';for(const [x,y,r,c] of [[900,110,62,'#fff'],[1040,190,40,'#ff6a4d'],[770,70,34,'#ff6a4d']])for(let i=0;i<14;i++){const a=i*Math.PI/7;f+=`<path stroke="${c}" d="M${x+Math.cos(a)*r*.4} ${y+Math.sin(a)*r*.4}L${x+Math.cos(a)*r} ${y+Math.sin(a)*r}"/>`}
@@ -221,9 +226,9 @@ const days=[['2026-12-31','12/31 목 · 니세코',[
 ['18:30','안누프리 야간 스키','점보 제1쿼드가 멈췄으면 쉬기. 야간권 ¥3,700, 곤돌라역 매표소. 패밀리부터. 운전자는 술 금지.',[['#course','코스 보기'],[dir('Hotel101 Niseko','Niseko Annupuri International Ski Area'),'길찾기']]],
 ['21:30','호텔 복귀','체력이 되면 자정 불꽃놀이까지. 누크 옆 광장, 무료. 날씨가 나쁘면 취소될 수 있어요.']]],
 ['2027-01-01','1/1 금 · 안누프리 → 삿포로',[
-['07:00','날씨, 도로, 리프트 확인','폭풍이나 통제면 스키 없이 바로 삿포로로.',[['#home','판단 기준'],['#ski','스키장 상황']]],
-['07:30','체크아웃, 짐은 차에','귀중품은 차에 보이게 두지 마세요. 새해 특별 곤돌라(07:20, ¥2,000)는 선택이에요.'],
-['08:00','안누프리 도착','무료 주차. 일반권은 08:10부터 팔아요. 5시간권 1인 ¥6,700.',[[dir('Hotel101 Niseko','Niseko Annupuri International Ski Area'),'길찾기']]],
+['07:00','날씨, 도로, 리프트 확인','도로와 스키장을 따로 판단해요. 도로가 통제되거나 시야가 나쁘면 이동하지 말고 호텔에서 기다리기.',[['#home','판단 기준'],['#ski','스키장 상황']]],
+['07:30','체크아웃, 짐은 차에','귀중품은 차에 보이게 두지 마세요. 07:20 특별 곤돌라를 타려면 아래 조기 출발 일정을 보세요.'],
+['08:00','안누프리 도착','가는 길이 안전할 때만. 무료 주차. 일반권은 08:10부터 팔아요. 5시간권 1인 ¥6,700.',[[dir('Hotel101 Niseko','Niseko Annupuri International Ski Area'),'길찾기']]],
 ['08:30','하늘이 보이면 스키 없이 곤돌라 전망 (선택)','남편분과 풍경만 볼 때예요. 장비 없이 왕복할 수 있는지 매표소에 먼저 물어보세요. 안 되거나 안 보이면 바로 스키. 왕복 1인 ¥2,890.'],
 ['09:15','파라다이스, 주니어 같이','남편분과 천천히.',[['#course','가는 길']]],
 ['10:00','고수만 곤돌라 → 유토피아 1~2번','곤돌라로 올라가 스키로 내려와요. 곤돌라가 돌 때만. 남편분은 레스트하우스에서 휴식.'],
@@ -233,17 +238,30 @@ const days=[['2026-12-31','12/31 목 · 니세코',[
 ['16:00','더 놋 삿포로 체크인','호텔 주차장이 없어요. 1층 세이코마트는 18:00까지, 그 뒤에는 코코노 1층 로손이나 돈키호테.',[['#move','주차장 비교'],['#near','근처 시설']]],
 ['19:30','저녁, 돈키호테','게 요리 가니쇼군은 호텔에서 200m 이내, 전화 예약. 돈키호테는 24시간.']]],
 ['2027-01-02','1/2 토 · 귀국',[
-['07:00','항공편과 도로 확인','WE532 결항이나 통제가 있으면 항공사와 렌트카 업체에 바로 연락.',[['https://www.hokkaido-airports.com/ja/new-chitose/','공항 운항 정보']]],
+['07:00','항공편과 도로 확인','결항이나 통제가 있으면 항공사와 렌트카 업체에 바로 연락. 날씨가 나쁘면 06:30에 확인하고 아래 조기 출발 일정으로.',[['https://www.hokkaido-airports.com/ja/new-chitose/','공항 운항 정보']]],
 ['08:00','아침','1층 세이코마트가 08:00에 열어요. 또는 호텔 조식.'],
 ['09:00','체크아웃, 바로 출발','폭설로 늦어질 수 있어 반납과 공항 도착이 먼저예요. 피리아는 예비 일정이에요.',[[dir('THE KNOT SAPPORO','Hokkaido Travel Car Rental Chitose'),'길찾기']]],
 ['10:10','치토세에서 셀프 주유','ENEOS 챌린지, 24시간. 영수증 보관.',[[dir('THE KNOT SAPPORO','千歳市清水町6丁目26'),'역앞 셀프점'],[dir('THE KNOT SAPPORO','千歳市錦町4丁目28番地'),'니시키마치점']]],
 ['10:30','렌트카 반납','도착 전에 영업소로 연락. 반납과 셔틀이 되는지 미리 확답받아야 해요.',[['#move','렌트카 확인']]],
-['11:15','신치토세공항 도착','체크인부터. 줄이 짧으면 국내선 3층 간타로(11:00부터)나 lavi, 국제선 간타로. 선물도 여기서.'],
+['11:15','신치토세공항 도착','체크인부터. 날씨가 나쁘면 식사와 쇼핑은 건너뛰기. 줄이 짧으면 국내선 3층 간타로(11:00부터)나 lavi, 국제선 간타로. 선물도 여기서.'],
 ['14:05','신치토세 출발','파라타항공 WE532.'],
 ['17:30','인천 T1 도착','출발은 T2였어요. 차를 T2에 세웠다면 셔틀로 이동.']]]];
+const opt={'2027-01-01':['선택: 새해 특별 곤돌라를 탈 때','기본 일정(07:30 체크아웃, 08:00 도착)으로는 07:20 운행을 타기 어려워요. 아래처럼 일찍 움직일 때만 가능해요. 스키로 내려오는 길이 중급이라 본인만 타고, 남편분은 아래에서 기다려야 해요.',[
+['06:00','날씨, 도로, 곤돌라 확인','하나라도 안 좋으면 포기하고 기본 일정으로.'],
+['06:20','체크아웃, 짐은 차에',''],
+['06:40','안누프리로 출발','도로 통제가 없고 안전할 때만.'],
+['07:00','특별권 구매','곤돌라역 야외 창구, 1인 ¥2,000. 줄 선 본인 것만 살 수 있어요.'],
+['07:20','특별 곤돌라','08:20까지 운행해요.'],
+['08:10','일반 리프트권 구매','5시간권 1인 ¥6,700. 특별권과 별도예요. 이후는 기본 일정대로.']]],
+'2027-01-02':['선택: 날씨가 나쁘면 07:30~08:00 출발','06:30에 확인해서 눈이 많이 오거나 강풍, 도로 통제 예고, 예상 이동 2시간 이상 중 하나라도 해당되면 일찍 떠나요. 이미 통제 중이면 이동하지 말고 풀릴 때까지 기다리면서 항공사와 렌트카 업체에 연락하세요. 이날은 쇼핑과 식사보다 차량 반납과 공항 도착이 먼저예요.',[
+['06:30','날씨, 도로, 항공편 확인','지도 앱으로 렌트카 반납점까지 걸리는 시간을 보세요.'],
+['07:30','체크아웃, 출발','늦어도 08:00. 세이코마트는 08:00에 여니 아침은 전날 밤 돈키호테에서 사두기.'],
+['09:30','치토세에서 셀프 주유','ENEOS 챌린지, 24시간. 일찍 도착하면 이 근처에서 기다리기.'],
+['10:00','렌트카 반납','바우처상 10:00에 열어요. 더 일찍 반납할 수 있는지, 셔틀이 바로 있는지 미리 물어보세요.'],
+['10:45','신치토세공항 도착','체크인부터. 쇼핑과 식사는 그 뒤에.']]]};
 const all=days.flatMap(([d,,e])=>e.map(x=>({at:new Date(d+'T'+x[0]+':00+09:00'),d,x})));
 const evl=x=>x[3]?`<div class="lk">${x[3].map(l=>A(l[0],l[1])).join('')}</div>`:'';
-$('days').innerHTML=days.map(([d,t,e])=>`<h2>${t}</h2><ol class="r">${e.map(x=>`<li class="ev" data-k="${d+x[0]}"><time>${x[0]}</time><div><b>${x[1]}</b>${x[2]?`<p class="s">${x[2]}</p>`:''}${evl(x)}</div></li>`).join('')}</ol>`).join('');
+$('days').innerHTML=days.map(([d,t,e])=>`<h2>${t}</h2><ol class="r">${e.map(x=>`<li class="ev" data-k="${d+x[0]}"><time>${x[0]}</time><div><b>${x[1]}</b>${x[2]?`<p class="s">${x[2]}</p>`:''}${evl(x)}</div></li>`).join('')}</ol>${opt[d]?`<div class="warn"><strong>${opt[d][0]}</strong><p>${opt[d][1]}</p><ol class="r">${opt[d][2].map(x=>`<li class="ev"><time>${x[0]}</time><div><b>${x[1]}</b>${x[2]?`<p class="s">${x[2]}</p>`:''}</div></li>`).join('')}</ol></div>`:''}`).join('');
 const tick=()=>{const n=Date.now(),i=all.findIndex(e=>e.at>n),nx=all[i],cur=i>0?all[i-1]:null;
 document.querySelectorAll('.ev').forEach(l=>l.classList.toggle('on',!!cur&&l.dataset.k===cur.d+cur.x[0]));
 if(!nx){$('now').innerHTML='<b>여행이 끝났어요</b>';return}
@@ -262,7 +280,7 @@ $('rent').innerHTML=[['1순위 호텔101 안 Next Stage','스키, 폴, 부츠 1�
 
 const IC={car:'<path d="M5 20v-6l3-6h12l3 6v6z"/><circle cx="9" cy="20" r="2.5"/><circle cx="19" cy="20" r="2.5"/>',tic:'<path d="M4 9h20v10H4z"/><path d="M17 9v10" stroke-dasharray="2 2"/>',gon:'<path d="M3 7L25 3M14 5v4"/><rect x="7" y="9" width="14" height="13" rx="3"/><path d="M7 15h14"/>',lift:'<path d="M3 7L25 3M14 5v10M8 15h12M8 9v11h12"/>',run:'<path d="M6 3q16 4 6 9t8 13"/>',foot:'<circle cx="14" cy="5" r="2.5"/><path d="M14 8v8l-5 8M14 16l5 8M8 12h12"/>',warn:'<path d="M14 4l11 20H3zM14 11v6M14 20.500v.5"/>',home:'<path d="M4 13L14 4l10 9M7 11v13h14V11"/>',view:'<path d="M3 23L11 9l5 8 3-4 6 10z"/>',ski:'<path d="M4 23L20 7M9 25L25 9"/>'};
 const flow=a=>`<ol class="fl">${a.map(([i,t,p,c])=>`<li class="${c||''}"><svg viewBox="0 0 28 28" aria-hidden="true">${IC[i]}</svg><div><b>${t}</b>${p?`<p>${p}</p>`:''}</div></li>`).join('')}</ol>`;
-$('rentflow').innerHTML=flow([['home','12/31 16:00 체크인하면서 대여'],['ski','안누프리 야간 스키'],['home','호텔에서 하룻밤 보관'],['ski','1/1 오전 스키'],['home','11:00 호텔에 반납','삿포로로 떠나기 전에'],['car','늦어도 11:30까지 출발','도로 통제가 없고 안전할 때만']]);
+$('rentflow').innerHTML=flow([['home','12/31 16:00 체크인하면서 대여'],['ski','안누프리 야간 스키'],['home','호텔에서 하룻밤 보관'],['ski','1/1 오전 스키'],['home','11:00 호텔에 반납','삿포로로 떠나기 전에'],['car','늦어도 11:30까지 출발','도로 통제가 없고 안전한 운행이 가능할 때만']]);
 $('routesC').innerHTML=[
 ['안누프리 · 둘이 같이, 첫 코스','12/31 밤',[['foot','베이스에서 조금 걸어 올라가기'],['lift','점보 제1쿼드'],['run','패밀리 580m','평균 6°','b']]],
 ['안누프리 · 둘이 같이, 긴 코스','12/31 밤, 1/1 아침',[['lift','점보 제1쿼드'],['run','파라다이스 560m','평균 11°','b'],['run','주니어 960m','평균 9°. 합쳐서 약 1.5km','b']]],
@@ -291,16 +309,16 @@ const W=(o,c)=>[[o*60,c*60]],CL={a:[[600,720],[840,1050]],b:[[600,720],[840,1050
 ['세븐일레븐 굿찬 히라후','편의점','550m','06:00~23:00와 24시간 영업 정보가 섞여 있어요','cf unk','','7-Eleven Kutchan Hirafu'],
 ['로손 니세코 히라후','편의점','870m',{a:W(7,23),b:W(7,23)},'reg unk','','Lawson Niseko Hirafu'],
 ['세이코마트 히라후','편의점','1.2km',{a:W(6.5,24),b:W(6.5,24),c:W(6.5,24)},'ok','','Seicomart Niseko Hirafu','https://store.seicomart.co.jp/trans_detail.php?nbr=21821'],
-['사츠도라 히라후','드러그스토어','1.3km',{a:W(11,23),b:W(11,23)},'ok','1/1은 공식 특별 시간, 12/31은 평소 시간이에요. 0136-21-7551','SATUDORA Niseko Hirafu','https://shop.satudora.co.jp/detail/store-nisekohirafu/'],
+['사츠도라 히라후','드러그스토어','1.3km',{a:W(11,23),b:W(11,23)},{a:'reg unk',b:'ok'},'0136-21-7551','SATUDORA Niseko Hirafu','https://shop.satudora.co.jp/detail/store-nisekohirafu/'],
 ['세이코마트 니세코','편의점','니세코 시내',{a:W(6,20),b:[],c:[]},'ok','','Seicomart Niseko','https://store.seicomart.co.jp/detail.php?nbr=21975'],
 ['세븐일레븐 니세코','편의점','차로 이동',{a:W(0,24),b:W(0,24)},'reg unk','','7-Eleven Niseko Soga'],
-['이데미쓰 굿찬미나미','주유소','2.8km',{a:W(7,18.5),b:'미확인'},'reg unk','평소 월~토 07:00~18:30, 공휴일 07:00~17:30, 일요일 휴무. 연말연시 안내가 없으니 전화로 확인하세요. 0136-22-0683','Idemitsu Kutchan Minami','https://map.idemitsu.com/b/a/info/0000000239/']],
+['이데미쓰 굿찬미나미','주유소','2.8km',{a:W(7,18.5),b:'미확인'},{a:'reg unk',b:'unk'},'평소 월~토 07:00~18:30, 공휴일 07:00~17:30, 일요일 휴무. 연말연시 안내가 없으니 전화로 확인하세요. 0136-22-0683','Idemitsu Kutchan Minami','https://map.idemitsu.com/b/a/info/0000000239/']],
 '삿포로':[
 ['세이코마트 더 놋점','편의점','호텔 1층',{b:W(9,18),c:W(8,24)},'ok','','Seicomart The Knot Sapporo','https://store.seicomart.co.jp/detail.php?nbr=22442'],
-['로손 코코노 스스키노','편의점','걸어갈 거리, 코코노 1층',{b:'영업, 시간 미확인'},'rq unk','18:00에 호텔 세이코마트가 닫은 뒤 갈 곳이에요.','ローソン COCONO SUSUKINO','https://cocono-susukino.jp/information/detail/87'],
+['로손 코코노 스스키노','편의점','걸어갈 거리, 코코노 1층',{b:'영업 안내 있음, 시간 미확인'},'unk','18:00에 호텔 세이코마트가 닫은 뒤 갈 곳이에요. 코코노 공지가 이미지라 직접 읽지는 못했어요.','ローソン COCONO SUSUKINO','https://cocono-susukino.jp/information/detail/87'],
 ['마츠모토키요시 다누키코지 Part2','드러그스토어','50m',{b:W(14,23),c:W(10,23)},'ok','011-252-1510','マツモトキヨシ 札幌狸小路Part2店','https://www.matsukiyococokara-online.com/map?kid=15106911'],
-['MEGA 돈키호테 다누키코지','쇼핑','70m',{b:W(0,24),c:W(0,24)},'reg','연중무휴','MEGA Don Quijote Sapporo Tanukikoji'],
-['사츠도라 다누키코지 5초메','드러그스토어','210m',{b:W(12,23),c:W(12,23)},'ok','1/1은 공식 특별 시간, 1/2은 평소 시간이에요. 011-252-5060','SATUDORA Tanukikoji 5-Chome','https://shop.satudora.co.jp/detail/store-tanukikoji5chome/'],
+['MEGA 돈키호테 다누키코지','쇼핑','70m',{b:W(0,24),c:W(0,24)},'reg','평소 24시간, 연중무휴라고 안내해요.','MEGA Don Quijote Sapporo Tanukikoji'],
+['사츠도라 다누키코지 5초메','드러그스토어','210m',{b:W(12,23),c:W(12,23)},{b:'ok',c:'reg unk'},'011-252-5060','SATUDORA Tanukikoji 5-Chome','https://shop.satudora.co.jp/detail/store-tanukikoji5chome/'],
 ['ENEOS 미나미4조','주유소','630m',{a:W(7.5,18),b:[],c:[]},'ok','','ENEOS 札幌 南4条東3丁目','https://do-ene.jp/news/'],
 ['ENEOS 챌린지 미나미9조','셀프 주유소','차로 이동',{a:W(0,24),b:W(0,24),c:W(0,24)},'ok','','札幌市中央区南9条西11丁目1番1号','https://do-ene.jp/news/',1],
 ['ENEOS 챌린지 치토세역앞 셀프','셀프 주유소','반납 전에',{a:W(0,24),b:W(0,24),c:W(0,24)},'ok','','千歳市清水町6丁目26','https://do-ene.jp/news/',1],
@@ -310,8 +328,8 @@ let na=Date.now()<new Date('2027-01-01T11:30:00+09:00')?'니세코':'삿포로';
 const h2=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
 const drawN=()=>{const j=new Date(Date.now()+9*36e5).toISOString(),k={'2026-12-31':'a','2027-01-01':'b','2027-01-02':'c'}[j.slice(0,10)],m=+j.slice(11,13)*60+ +j.slice(14,16);
 $('nseg').innerHTML=Object.keys(NR).map(x=>`<button type="button" data-na="${x}" aria-pressed="${x===na}">${x}</button>`).join('');
-$('nlist').innerHTML=NR[na].map(r=>{const H=r[3],t=k&&typeof H==='object'&&H[k],o=Array.isArray(t)&&t.some(([a,b])=>m>=a&&m<b),u=/unk|cf/.test(r[4]),one=v=>typeof v==='string'?v:!v.length?'<b>휴무</b>':v[0][0]===0&&v[0][1]===1440?'24시간':v.map(([a,b])=>h2(a)+'~'+h2(b)).join(', ');
-return `<li><div class="row"><span><b>${r[0]}</b> <small>${r[1]} · ${r[2]}</small></span>${Array.isArray(t)?`<b class="${o&&!u?'':'off'}">${o?(u?'평소라면 영업 중':'영업 중'):'닫힘'}</b>`:''}</div><p>${typeof H==='string'?H:Object.entries(H).map(([d,v])=>DK[d]+' '+one(v)).join(' · ')}${r[5]?'<br>'+r[5]:''}</p>${B(r[4])}${SRC(r[7])}<div class="lk">${A(map(r[6]||r[0]),'지도')}${r[8]?A(dir('THE KNOT SAPPORO',r[6]),'길찾기'):''}</div></li>`}).join('');
+$('nlist').innerHTML=NR[na].map(r=>{const H=r[3],t=k&&typeof H==='object'&&H[k],o=Array.isArray(t)&&t.some(([a,b])=>m>=a&&m<b),S=d=>typeof r[4]==='string'?r[4]:r[4][d],u=k&&S(k)!=='ok',one=v=>typeof v==='string'?v:!v.length?'<b>휴무</b>':v[0][0]===0&&v[0][1]===1440?'24시간':v.map(([a,b])=>h2(a)+'~'+h2(b)).join(', ');
+return `<li><div class="row"><span><b>${r[0]}</b> <small>${r[1]} · ${r[2]}</small></span>${Array.isArray(t)?`<b class="${o&&!u?'':'off'}">${o?(u?'평소라면 영업 중':'영업 중'):'닫힘'}</b>`:''}</div>${typeof H==='string'?`<p>${H}</p>${B(r[4])}`:DT(Object.entries(H).map(([d,v])=>[DK[d],one(v),Array.isArray(v)&&!v.length?'off':S(d)]))}${r[5]?`<p>${r[5]}</p>`:''}${SRC(r[7])}<div class="lk">${A(map(r[6]||r[0]),'지도')}${r[8]?A(dir('THE KNOT SAPPORO',r[6]),'길찾기'):''}</div></li>`}).join('');
 $('ninfo').innerHTML=na==='니세코'?'<h3>호텔 안</h3><p>수영장과 인공온천 08:00~22:00, 사우나, 헬스장 24시간, 세탁실, 스키 렌탈숍.</p><p>굿찬후생병원은 12/30~1/3 외래를 쉬어요. 급하면 119.</p>':'<h3>쇼핑 팁</h3><p>호텔 세이코마트는 1/1에 18:00에 닫아요. 그 뒤에는 코코노 1층 로손을 쓰고, 돈키호테는 사람이 적은 밤늦게 가세요. 면세는 여권이 필요하고, 물건에 따라 근처 드러그스토어가 더 싸요.</p>'};drawN();setInterval(drawN,6e4);
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.ca){ca=d.ca;cf='all';drawC();document.querySelector(`[data-ca="${ca}"]`).focus()}else if(d.cf){cf=d.cf;drawC();document.querySelector(`[data-cf="${cf}"]`).focus()}else if(d.na){na=d.na;drawN();document.querySelector(`[data-na="${na}"]`).focus()}});
 
@@ -319,49 +337,50 @@ const fac=(id,label,l,r,b,park,cafe)=>{$(id).innerHTML=`<svg viewBox="0 0 380 42
 fac('mapA','안누프리 약도: 무료 주차장에서 곤돌라역 매표소와 누크 안누프리로 걸어가요',['곤돌라','08:30~15:15 낮에만'],['점보 제1쿼드','야간은 이것'],[['곤돌라역','매표소, 보관함','#1746d1',1],['레스트하우스','식당, 화장실','#4d5876'],['누크 안누프리','발권기, 렌탈','#c22c10',1]],'무료 주차장');
 fac('mapH','히라후 약도: 제1주차장에서 .Base 매표소로 걸어가요',['에이스 곤돌라','위에 NEST813 카페'],['패밀리 쿼드','초급 코스'],[['웰컴센터','버스, 발권기만','#4d5876'],['.Base','매표소, 렌탈','#1746d1',1],['에이스 패밀리','매표소','#c22c10',1]],'히라후 제1주차장',1);
 const shut=()=>{const p=new Date(Date.now()+9*36e5),m=p.getUTCHours()*60+p.getUTCMinutes(),n=(a,z)=>{for(let t=a;t<=z;t+=30)if(t>=m)return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');return '오늘 운행 끝'};$('shut').innerHTML='<p>다음 셔틀</p><b>호텔 출발 '+n(445,1345)+'</b><b>웰컴센터 출발 '+n(460,1360)+'</b>'};const hm=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');$('shuttab').innerHTML=Array.from({length:31},(_,i)=>445+i*30).map(t=>`<tr><td><b>${hm(t)}</b></td><td>${hm(t+8)}</td><td><b>${hm(t+15)}</b></td><td>${hm(t+23)}</td></tr>`).join('');shut();setInterval(shut,3e4);
-$('movelinks').innerHTML=LK('히라후 무료 순환버스','https://hirafufreebus.com/top','누구나 무료')+LK('니세코 지역 교통 안내','https://www.niseko.ne.jp/en/getting-to-niseko2/','','en')+`<li><b>홋카이도 도로 통제</b><p class="s">출발 전에 검색해서 확인하세요.</p><div class="lk">${A('https://www.google.com/search?q='+encodeURIComponent('北海道 道路情報 通行止め 国道276号 国道230号'),'검색')}</div></li>`+LK('신치토세공항 운항 정보','https://www.hokkaido-airports.com/ja/new-chitose/');
+$('movelinks').innerHTML=LK('히라후 무료 순환버스','https://hirafufreebus.com/top','누구나 무료')+LK('니세코 지역 교통 안내','https://www.niseko.ne.jp/en/getting-to-niseko2/','','en')+LK('홋카이도 도로 통제','https://www.road-info-prvs.mlit.go.jp/roadinfo/','홋카이도개발국 공식 정보예요. 출발 전에 국도 230호, 276호, 5호를 확인하세요. 고속도로는 따로 봐야 해요.')+LK('신치토세공항 운항 정보','https://www.hokkaido-airports.com/ja/new-chitose/');
 
 const food=[['12/31 저녁 · 니세코',[
-['AFURI 히라후','유자 라멘. 09:00~22:30, 마지막 주문 22:00. 대기가 길어요. 0136-55-7756','AFURI Niseko Hirafu','reg unk','https://setsuniseko.com/ja/dining/afuri/'],
-['에비스테이','이자카야. 18:00~23:00, 마지막 주문 22:00. 1/1 휴무. 예약을 24시간 안에 취소하면 1인 ¥7,000이 나와요. 0136-22-6544','Ebisutei Niseko Hirafu','reg unk','https://tablecheck.com/en/shops/nisekoebisutei/reserve'],
-['카라비나','안누프리 쪽 이자카야. 18:00~23:00, 마지막 주문 22:00. <b>예약해야 해요.</b> 0136-50-2850','Karabina Niseko','reg unk','https://www.karabina-niseko.com/']]],
-['1/1 점심',[['아리오 삿포로 식당가','1층 식당가 1/1 10:00~19:00, 2층 푸드코트 09:00~19:00.','アリオ札幌','ok','https://sapporo.ario.jp/information/news/1100012295/'],
-['돈구리 아리오 삿포로점','1/1 09:00~19:00, 1/2 10:00~19:00. 11:30에 떠나면 14시쯤 들를 수 있어요.','どんぐり アリオ札幌店','ok','https://www.donguri-bake.co.jp/information/2766']]],
-['1/1 저녁 · 삿포로 (영업하는 곳)',[
-['게 요리 가니쇼군 삿포로본점 (추천)','1/1 영업해요. 평소 11:00~15:00, 17:00~22:00이고 마지막 주문은 21:30. 1/1은 온라인 예약이 막혀 있으니 <b>전화로 예약</b>하세요. 전화는 11:00~19:30, 011-222-2588','北海道かに将軍 札幌本店','reg unk','https://www.hotpepper.jp/strJ000027063/'],
-['게 요리 가니혼케 삿포로역앞 본점','1/1 11:30~21:00. 12/31은 식당 휴무, 11:00~16:00 매장 판매만. 더 놋에서 직선 1km. 011-222-0018','札幌かに本家 札幌駅前本店','ok','https://www.kani-honke.co.jp/post/news-20261110'],
-['아부리야 총본점','숯불구이와 스시. 1/1 17:00~22:00, 새해 10% 가산. 전날까지 예약한 코스는 가산이 없어요. 011-530-6666','炭焼・寿し処 炙屋 総本店 すすきの','rq','https://hokkaido-sapporolion.jp/shop/aburiya/honten.html'],
-['데시카가 라멘 라멘요코초점','1/1 10:00~15:30, 16:30~22:00. 가볍게 먹을 때.','弟子屈ラーメン 札幌ラーメン横丁店','ok','https://www.teshikaga-ramen.com/2026/12/?post_type=news'],
-['징기스칸 MASAJIN 스스키노 본점','양고기 구이. 평소 17:00부터, 쉬는 날이 일정하지 않아요. 011-555-7936','北海道ジンギスカンMASAJINすすきの本店','reg unk','https://masajin.jp/access.html']]],
+['AFURI 히라후','유자 라멘. 대기가 길어요. 0136-55-7756','AFURI Niseko Hirafu',[['12/31','09:00~22:30','reg unk','22:00']],'https://setsuniseko.com/ja/dining/afuri/'],
+['에비스테이','이자카야. 예약을 24시간 안에 취소하면 1인 ¥7,000이 나와요. 0136-22-6544','Ebisutei Niseko Hirafu',[['12/31','18:00~23:00','reg unk','22:00'],['1/1','휴무','off']],'https://tablecheck.com/en/shops/nisekoebisutei/reserve'],
+['카라비나','안누프리 쪽 이자카야. <b>예약해야 해요.</b> 0136-50-2850','Karabina Niseko',[['12/31','18:00~23:00','reg unk','22:00']],'https://www.karabina-niseko.com/']]],
+['1/1 점심',[
+['아리오 삿포로 식당가','1층 식당가예요. 2층 푸드코트는 1/1 09:00~19:00, 1/2 10:00~19:00.','アリオ札幌',[['1/1','10:00~19:00','ok','가게마다 달라요'],['1/2','11:00~19:00','ok','가게마다 달라요']],'https://sapporo.ario.jp/information/news/1100012295/'],
+['돈구리 아리오 삿포로점','빵집. 11:30에 안전하게 떠나면 14시쯤 들를 수 있어요.','どんぐり アリオ札幌店',[['1/1','09:00~19:00','ok'],['1/2','10:00~19:00','ok']],'https://www.donguri-bake.co.jp/information/2766']]],
+['1/1 저녁 · 삿포로',[
+['게 요리 가니쇼군 삿포로본점 (추천)','쉬는 날은 없다고 나오지만 1/1 시간은 확인하지 못했어요. 온라인 예약이 막혀 있으니 <b>전화로 영업과 예약을 같이</b> 확인하세요. 전화 11:00~19:30, 011-222-2588','北海道かに将軍 札幌本店',[['1/1','11:00~15:00<br>17:00~22:00','reg unk','14:00, 21:30']],'https://www.hotpepper.jp/strJ000027063/'],
+['게 요리 가니혼케 삿포로역앞 본점','가니쇼군이 안 되면 여기. 더 놋에서 직선 1km. 011-222-0018','札幌かに本家 札幌駅前本店',[['12/31','식당 휴무<br>매장 판매 11:00~16:00','off'],['1/1','11:30~21:00','ok','미확인']],'https://www.kani-honke.co.jp/post/news-20261110'],
+['데시카가 라멘 라멘요코초점','가볍게 먹을 때.','弟子屈ラーメン 札幌ラーメン横丁店',[['1/1','10:00~15:30<br>16:30~22:00','ok','미확인']],'https://www.teshikaga-ramen.com/2026/12/?post_type=news'],
+['아부리야 총본점','숯불구이와 스시. 새해 10% 가산이 있고, 전날까지 예약한 코스는 빠진다고 해요. 연휴 공지가 이미지라 직접 읽지는 못했으니 전화로 확인하세요. 011-530-6666','炭焼・寿し処 炙屋 総本店 すすきの',[['1/1','17:00~22:00','unk','평소 21:15']],'https://hokkaido-sapporolion.jp/shop/aburiya/honten.html'],
+['징기스칸 MASAJIN 스스키노 본점','양고기 구이. 쉬는 날이 일정하지 않아요. 011-555-7936','北海道ジンギスカンMASAJINすすきの本店',[['1/1','17:00부터','reg unk','미확인']],'https://masajin.jp/access.html']]],
 ['1/2 점심 · 신치토세공항',[
-['회전초밥 간타로 국내선점','국내선 3층. 1/2 11:00~20:30, 마지막 주문 20:15. 0123-25-3310','函太郎 新千歳空港店','ok','https://www.rdcgroup.co.jp/search/detail/template.html?id=138'],
-['회전초밥 간타로 국제선점','우리가 타는 국제선 쪽이라 제일 편해요. 09:00부터, 닫는 시간은 항공편에 따라 달라요. 연말연시 정상 영업. 0123-25-6330','函太郎 新千歳空港国際線店','ok','https://www.rdcgroup.co.jp/search/detail/template.html?id=147'],
-['스프카레 lavi 신치토세공항점','체크인 줄이 짧을 때만. 국내선 3층, 10:30~20:30, 마지막 주문 20:00. 연중무휴. 0123-21-8618','スープカレー lavi 新千歳空港店','reg unk','https://011bros.com/shop/chitose']]],
+['회전초밥 간타로 국제선점','우리가 타는 국제선 쪽이라 제일 편해요. 닫는 시간은 항공편에 따라 달라요. 0123-25-6330','函太郎 新千歳空港国際線店',[['1/2','09:00부터','ok','미확인']],'https://www.rdcgroup.co.jp/search/detail/template.html?id=147'],
+['회전초밥 간타로 국내선점','국내선 3층. 0123-25-3310','函太郎 新千歳空港店',[['1/2','11:00~20:30','ok','20:15']],'https://www.rdcgroup.co.jp/search/detail/template.html?id=138'],
+['스프카레 lavi 신치토세공항점','국내선 3층, 연중무휴. 체크인 줄이 짧을 때만. 0123-21-8618','スープカレー lavi 新千歳空港店',[['1/2','10:30~20:30','reg unk','20:00']],'https://011bros.com/shop/chitose']]],
 ['쉬거나 쉴 수 있는 곳',[
-['게 요리 효세츠노몬','1/1 휴무, 1/2 정상 영업.','氷雪の門 札幌','off ok','https://hyousetsu.co.jp/sp/news/detail.php?id=191'],
-['회전초밥 토리톤','1/1과 1/2 휴무.','回転寿しトリトン 札幌','off rq'],
-['돈구리 코코노 스스키노점','1/1 휴무, 1/2 10:00~21:00.','どんぐり ココノススキノ店','off ok','https://www.donguri-bake.co.jp/information/2766'],
-['스프카레 GARAKU, Suage+, 트레저','구글 지도에는 모두 1/1 휴무로 나오지만 공식 시간은 확인하지 못했어요. 1/2은 문 열기 전에 우리가 떠나요.','Soup Curry GARAKU Sapporo','unk','https://suage.info/news/1269/'],
-['회전초밥 네무로 하나마루','구글 지도에는 시내 지점이 모두 1/1 휴무로 나와요.','根室花まる すすきの','unk'],
-['데우치소바 이치무라','호텔101 근처 소바. 보통 1/1~1/3에 쉬어서 점심 후보에서 뺐어요. 0136-23-0603','Teuchi-Soba Ichimura Niseko','unk']]],
+['게 요리 효세츠노몬','','氷雪の門 札幌',[['1/1','휴무','off'],['1/2','정상 영업','ok']],'https://hyousetsu.co.jp/sp/news/detail.php?id=191'],
+['회전초밥 토리톤','지점 공지 파일은 직접 읽지 못했어요.','回転寿しトリトン 札幌',[['1/1, 1/2','휴무','off']]],
+['돈구리 코코노 스스키노점','','どんぐり ココノススキノ店',[['1/1','휴무','off'],['1/2','10:00~21:00','ok']],'https://www.donguri-bake.co.jp/information/2766'],
+['스프카레 GARAKU, Suage+, 트레저','구글 지도에는 모두 1/1 휴무로 나와요. 1/2은 문 열기 전에 우리가 떠나요.','Soup Curry GARAKU Sapporo',[['1/1','휴무일 가능성 높음','unk']],'https://suage.info/news/1269/'],
+['회전초밥 네무로 하나마루','구글 지도에는 시내 지점이 모두 1/1 휴무로 나와요.','根室花まる すすきの',[['1/1','휴무일 가능성 높음','unk']]],
+['데우치소바 이치무라','호텔101 근처 소바. 보통 1/1~1/3에 쉬어서 점심 후보에서 뺐어요. 0136-23-0603','Teuchi-Soba Ichimura Niseko',[['1/1','휴무일 가능성 높음','unk']]]]],
 ['디저트, 빵집, 1/2 아침',[
-['파티스리 피리아 FIGLIA 미쓰코시점 (예비)','더 놋에서 직선 260m. 1/1은 미쓰코시 휴무, 1/2은 백화점이 10:00에 열어요. 반납과 공항 도착이 먼저라 비행기가 늦춰졌을 때만 들르세요. 011-271-3311','FIGLIA 札幌三越','unk','https://www.mitsukoshi.mistore.jp/sapporo/news/news_detail0411.html'],
-['피리아 미야노사와점','평소 10:00~17:00. 새해 영업은 전화로 확인하세요. 011-671-7773','パティスリー フィリア 宮の沢店','reg unk'],
-["Espresso D'Works",'코코노 스스키노 1/2 08:00부터 (구글 지도 기준). 09:00 출발이라 시간이 빠듯해요.',"Espresso D'Works Sapporo Susukino",'unk']]]];
+['파티스리 피리아 FIGLIA 미쓰코시점 (예비)','더 놋에서 직선 260m. 백화점 시간이에요. 반납과 공항 도착이 먼저라 비행기가 늦춰졌을 때만 들르세요. 011-271-3311','FIGLIA 札幌三越',[['1/1','휴무 (백화점 휴관)','off'],['1/2','백화점 10:00~18:00','unk']],'https://www.mitsukoshi.mistore.jp/sapporo/news/news_detail0411.html'],
+['피리아 미야노사와점','전화로 확인하세요. 011-671-7773','パティスリー フィリア 宮の沢店',[['1/1','10:00~17:00','reg unk']]],
+["Espresso D'Works",'구글 지도 기준이에요. 09:00 출발이라 시간이 빠듯해요.',"Espresso D'Works Sapporo Susukino",[['1/2','08:00부터','unk']]]]]];
 $('shop').innerHTML=[
-['아리오 삿포로','전문점, 푸드코트<br>09:00~19:00<br>1층 식당가<br>10:00~19:00','전문점, 푸드코트<br>10:00~19:00<br>1층 식당가<br>11:00~19:00','ok','https://sapporo.ario.jp/information/news/1100012295/'],
-['MEGA 돈키호테 다누키코지','24시간','24시간','reg'],
-['미쓰코시','휴무','10:00~18:00','ok','https://www.mitsukoshi.mistore.jp/sapporo/news/news_detail0411.html'],
-['파르코','휴무','일반 매장<br>10:00~20:00','rq','https://sapporo.parco.jp/shopnews/?id=18809'],
-['지하상가','상점 휴무<br>통로는 지나갈 수 있어요','10:00~18:00','ok','https://www.sapporo-chikagai.jp/information/single/237'],
-['코코노 스스키노','대부분 휴무<br>로손, 영화관 등 일부 영업','영업','rq','https://cocono-susukino.jp/information/detail/87'],
-['스텔라플레이스','휴무<br>세븐일레븐, 스타벅스 07:00~22:00 등 일부만','영업. 매장마다 확인','ok','https://www.jr-tower.jp/topics/20261218_02.html'],
-['다이마루','휴무','휴무','ok','https://www.daimaru.co.jp/sapporo/news/15033.html']].map(x=>`<tr><td><b>${x[0]}</b><br>${B(x[3])}${SRC(x[4])}</td><td>${x[1]}</td><td>${x[2]}</td></tr>`).join('');
-$('food').innerHTML=food.map(([t,l])=>`<h2>${t}</h2><ul class="r">${l.map(r=>`<li><b>${r[0]}</b><p>${r[1]}</p>${B(r[3])}${SRC(r[4])}<div class="lk">${A(map(r[2]),'지도')}</div></li>`).join('')}</ul>`).join('');
+['아리오 삿포로',['전문점, 푸드코트<br>09:00~19:00<br>1층 식당가<br>10:00~19:00','ok'],['전문점, 푸드코트<br>10:00~19:00<br>1층 식당가<br>11:00~19:00','ok'],'https://sapporo.ario.jp/information/news/1100012295/'],
+['MEGA 돈키호테 다누키코지',['24시간','reg'],['24시간','reg']],
+['미쓰코시',['','off'],['10:00~18:00','ok'],'https://www.mitsukoshi.mistore.jp/sapporo/news/news_detail0411.html'],
+['파르코',['공식 페이지 재확인 못 함','off'],['일반 매장<br>10:00~20:00','unk'],'https://sapporo.parco.jp/shopnews/?id=18809'],
+['지하상가',['통로는 지나갈 수 있어요','off'],['10:00~18:00','ok'],'https://www.sapporo-chikagai.jp/information/single/237'],
+['코코노 스스키노',['대부분 휴무<br>로손, 영화관 등 일부 영업','unk'],['영업','unk'],'https://cocono-susukino.jp/information/detail/87'],
+['스텔라플레이스',['일부만 영업<br>세븐일레븐, 스타벅스 07:00~22:00','off'],['영업<br>매장마다 확인','unk'],'https://www.jr-tower.jp/topics/20261218_02.html'],
+['다이마루',['','off'],['','off'],'https://www.daimaru.co.jp/sapporo/news/15033.html']].map(x=>`<tr><td><b>${x[0]}</b><br>${SRC(x[3])}</td>${[x[1],x[2]].map(c=>`<td>${c[0]?c[0]+'<br>':''}${B(c[1])}</td>`).join('')}</tr>`).join('');
+$('food').innerHTML=food.map(([t,l])=>`<h2>${t}</h2><ul class="r">${l.map(r=>`<li><b>${r[0]}</b>${r[1]?`<p>${r[1]}</p>`:''}${DT(r[3])}${SRC(r[4])}<div class="lk">${A(map(r[2]),'지도')}</div></li>`).join('')}</ul>`).join('');
 
-const L=[['출발 전에 꼭',[['trip','Trip.com과 업체에 12/31 인수, 1/2 반납 정상 영업인지 확답 받기'],['rshut','12/31과 1/2에 렌트카 셔틀이 다니는지 확인'],['planb','확답이 없으면 다른 렌트카나 버스 알아보기'],['late','렌트카 인수가 13시쯤으로 늦어도 되는지 묻기'],['tire','스터드리스(겨울용) 타이어 포함 확인'],['we532','두 사람 모두 오는 편 WE532 발권 확인'],['idp','운전자 국제운전면허증 원본, 한국 면허증, 여권'],['gear','호텔101 렌탈숍에 두 사람 장비 재고 문의']]],
+const L=[['출발 전에 꼭',[['trip','Trip.com과 업체에 12/31 인수, 1/2 반납 정상 영업인지 확답 받기'],['rshut','12/31과 1/2에 렌트카 셔틀이 다니는지 확인'],['early','1/2 10:00보다 일찍 반납할 수 있는지, 아침 셔틀이 있는지 묻기'],['planb','확답이 없으면 다른 렌트카나 버스 알아보기'],['late','렌트카 인수가 13시쯤으로 늦어도 되는지 묻기'],['tire','스터드리스(겨울용) 타이어 포함 확인'],['we532','두 사람 모두 오는 편 WE532 발권 확인'],['idp','운전자 국제운전면허증 원본, 한국 면허증, 여권'],['gear','호텔101 렌탈숍에 두 사람 장비 재고 문의']]],
 ['예약과 서류',[['data','로밍이나 eSIM (셔틀 신청에 데이터 필요)'],['vjw','Visit Japan Web 등록'],['ins','여행자보험 스키 특약'],['din1','12/31 저녁 예약'],['din2','1/1 저녁 가니쇼군 19:30 전화 예약 (온라인은 막혀 있어요)'],['mp','M-PARKING이나 가타오카 주차장 1/1 영업 확인'],['gview','안누프리 곤돌라를 장비 없이 탈 수 있는지 묻기'],['ci','온라인 체크인']]],
-['눈보라 대비',[['road','1/1과 1/2 아침 도로 통제 확인'],['fly','1/2 WE532 결항, 지연 확인'],['fuel','12/31에 기름 절반 이상 확인 (굿찬 주유소 연휴 영업 미확인)'],['kit','차에 물, 간식, 담요, 장갑 두기'],['shov','렌트카에 삽과 눈 브러시가 있는지 확인']]],
+['눈보라 대비',[['road','1/1과 1/2 아침 도로 통제 확인 (통제 중이면 이동하지 않기)'],['fly','1/2 WE532 결항, 지연 확인'],['fuel','12/31에 기름 절반 이상 확인 (굿찬 주유소 연휴 영업 미확인)'],['kit','차에 물, 간식, 담요, 장갑 두기'],['shov','렌트카에 삽과 눈 브러시가 있는지 확인']]],
 ['렌트카 받는 날',[['form','착륙 직후 셔틀 신청 폼 보내기'],['b98','국제선 98번 정류장으로 가기'],['delay','비행기가 늦으면 업체와 Trip.com에 바로 연락 (15:00 마감)'],['dmg','출발 전에 차량 외관 사진 찍기']]],
 ['렌트카 돌려주는 날',[['g9','삿포로에서 09:00 출발'],['gas','치토세 24시간 셀프(ENEOS 챌린지)에서 주유하고 영수증 보관'],['call','도착 전에 영업소로 연락'],['r1030','10:30까지 반납'],['left','차 안에 두고 내린 물건 확인']]],
 ['짐',[['wear','스키복, 고글, 장갑, 넥워머'],['base','기능성 내의, 두꺼운 양말'],['swim','수영복 (호텔101 수영장)'],['shoe','미끄럼 방지 신발'],['med','상비약 (연휴에 쉬는 약국이 많아요)'],['cash','엔화 현금, 카드'],['chg','충전기, 보조배터리, 110V 어댑터']]]];
@@ -401,21 +420,24 @@ const jst=t=>{const d=new Date(+new Date(t)+9*36e5).toISOString();return{d:d.sli
 const OLDN={'휴업':'운휴/폐쇄','영업 종료':'당일 영업 종료','점검 대기':'운행 대기'};
 // official wording + timetable + age of the reading -> what is safe to show right now
 const eff=(l,at)=>{const n=jst(Date.now()),a=jst(at),sc=SC[l.name],raw=OLDN[l.state]||l.state,off='공식 표시: '+raw;
-if(!sc)return raw==='운휴/폐쇄'?['폐쇄','운영 시간 안내 없음']:[raw,''];
+if(!sc)return raw==='운휴/폐쇄'?['폐쇄','운영 시간 안내 없음']:old(at)||a.d!==n.d?['정보 갱신 지연','마지막 확인값 '+raw+' ('+kst(at)+')']:[raw,''];
+const run=/^(운행 중|감속 운행)$/.test(raw)&&!old(at)&&a.d===n.d;
 const [o,c0]=sc,c=l.name==='안누프리 점보 제1쿼드'&&n.d==='2026-12-31'?1380:c0,last='마지막 확인값 '+raw+' ('+kst(at)+')';
+if(run&&(n.m<o||n.m>=c))return[raw,'정규 시간 밖 운행'];
 if(n.m<o)return['영업 시작 전',h2(o)+' 시작 예정'];
-if(n.m>=c)return['당일 영업 종료','예정시간 기준'];
+if(n.m>=c)return['당일 영업 종료','예정 종료 시각이 지남'];
 if(old(at)||a.d!==n.d||a.m<o)return['정보 갱신 지연',last];
 if(raw==='운휴/폐쇄')return['일시 운휴','공식 표시: 운휴 또는 폐쇄'];
 if(raw==='당일 영업 종료'&&n.m<o+40)return['미확인',off+'. 전날 표시일 수 있어요'];
 return[raw,raw==='당일 영업 종료'?'예정보다 일찍 종료':'']};
-const effC=(st,at)=>{const n=jst(Date.now()),a=jst(at);return n.m<510?'영업 시작 전':n.m>=1140?'당일 영업 종료':old(at)||a.d!==n.d||a.m<510?'미확인 (갱신 지연)':st};
-const kst=t=>new Date(t).toLocaleString('ko-KR',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}),old=t=>Date.now()-new Date(t)>75*6e4;
-const poll=async()=>{let j;try{const q=await fetch('https://raw.githubusercontent.com/nur22h/sap2027/data/status.json?t='+Math.floor(Date.now()/12e4));if(!q.ok)throw 0;j=await q.json()}catch{$('alert').innerHTML='<strong>기상 경보를 불러오지 못했어요</strong><p>인터넷 연결을 확인하고 공식 페이지를 보세요.</p>'+btn;live.note='수집한 파일을 불러오지 못했어요.';store.doc('live/status').set(live).catch(()=>{});return}
+const effC=(st,at)=>{const n=jst(Date.now()),a=jst(at);return n.m<510?'영업 시작 전':n.m>=1140?'당일 영업 종료':old(at)||a.d!==n.d||a.m<510?'최신 정보 확인 필요':st};
+const kst=t=>new Date(t).toLocaleString('ko-KR',{timeZone:'Asia/Tokyo',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}),old=t=>Date.now()-new Date(t)>=60*6e4,ago=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4));return m<60?m+'분':m<1440?Math.floor(m/60)+'시간 '+m%60+'분':Math.floor(m/1440)+'일'};
+const poll=async()=>{let j,miss=0;try{const q=await fetch('https://raw.githubusercontent.com/nur22h/sap2027/data/status.json?t='+Math.floor(Date.now()/12e4));if(!q.ok)throw 0;j=await q.json();try{localStorage.liveCache=JSON.stringify(j)}catch{}}catch{live.fail='갱신 실패. 새 데이터를 불러오지 못했어요.';try{j=JSON.parse(localStorage.liveCache||'null')}catch{j=null}
+if(!j){$('alert').innerHTML='<strong>기상 경보 갱신 실패</strong><p>인터넷 연결을 확인하고 공식 페이지를 보세요.</p>'+btn;store.doc('live/status').set(live).catch(()=>{});return}miss=1}
 const R=j.resort,w=j.warn;
-if(R){live.lifts=R.lifts;live.courses=R.courses;live.snow=R.snow||'';live.at=R.at;live.src=R.src||'';live.checked=kst(R.at);live.note=old(R.at)?'새로 읽지 못해서 마지막 확인값이에요.':'';live.seen=Date.now();store.doc('live/status').set(live).catch(()=>{})}
-if(w){const hot=w.areas.some(a=>a.kinds.some(k=>k.severe));$('alert').innerHTML=`<strong>${hot?'기상 경보 발령 중':w.areas.some(a=>a.kinds.length)?'기상 주의보 발령 중':'지금 발령된 경보, 주의보 없음'}</strong>${w.areas.map(a=>`<p><b>${esc(a.area)}</b> ${a.kinds.length?a.kinds.map(k=>k.severe?'<b>'+esc(k.name)+'</b>':esc(k.name)).join(', '):'없음'}</p>`).join('')}<p class="s">일본 기상청, ${esc(kst(w.at))} 확인.${old(w.at)?' <b>갱신이 늦어지고 있으니 공식 페이지를 보세요.</b>':''} 도로 통제와 결항은 아래 버튼으로 따로 확인하세요.</p>`+btn}};
-const btn=`<div class="lk">${A('https://www.jma.go.jp/bosai/warning/','기상청 경보',1)}${A('https://www.google.com/search?q='+encodeURIComponent('北海道 道路情報 通行止め 国道230号 国道276号'),'도로 통제')}${A('https://www.hokkaido-airports.com/ja/new-chitose/','공항 운항')}</div>`;
+if(R){live.lifts=R.lifts;live.courses=R.courses;live.snow=R.snow||'';live.at=R.at;live.src=R.src||'';live.checked=kst(R.at);if(!miss)live.fail=j.errors?.resort?'갱신 실패. '+kst(j.ran)+'에 공식 페이지를 읽지 못했어요.':'';live.seen=Date.now();store.doc('live/status').set(live).catch(()=>{})}
+if(w){const hot=w.areas.some(a=>a.kinds.some(k=>k.severe));$('alert').innerHTML=`<strong>${hot?'기상 경보 발령 중':w.areas.some(a=>a.kinds.length)?'기상 주의보 발령 중':'지금 발령된 경보, 주의보 없음'}</strong>${w.areas.map(a=>`<p><b>${esc(a.area)}</b> ${a.kinds.length?a.kinds.map(k=>k.severe?'<b>'+esc(k.name)+'</b>':esc(k.name)).join(', '):'없음'}</p>`).join('')}<p class="s">일본 기상청, ${esc(kst(w.at))} 수집.${miss||j.errors?.warn?' <b>갱신 실패, 마지막 정상 수집 내용이에요.</b>':''}${old(w.at)?' <b>최신 정보 확인 필요: 수집한 지 '+ago(w.at)+' 지났어요.</b>':''} 도로 통제와 결항은 아래 버튼으로 따로 확인하세요.</p>`+btn}};
+const btn=`<div class="lk">${A('https://www.jma.go.jp/bosai/warning/','기상청 경보',1)}${A(ko('https://www.road-info-prvs.mlit.go.jp/roadinfo/'),'도로 통제')}${A('https://www.hokkaido-airports.com/ja/new-chitose/','공항 운항')}</div>`;
 (async()=>{
 db=store;
 const t=setTimeout(()=>say('불러오는 데 오래 걸려요. 연결을 확인하세요.'),1e4);
@@ -426,8 +448,10 @@ db.collection('items').onSnapshot(s=>{items=rows(s).sort((a,b)=>a.at-b.at);draw(
 db.collection('expenses').onSnapshot(s=>{exps=rows(s).sort((a,b)=>b.at-a.at);money()},er);
 db.doc('settings/rate').onSnapshot(s=>{if(s.exists&&document.activeElement!==$('rate')){$('rate').value=+s.data().v||'';money()}},()=>{});
 db.doc('live/status').onSnapshot(s=>{if(!s.exists)return;const d=s.data(),key=l=>/안누프리 (곤돌라|점보 제1)/.test(l.name)?0:/안누프리/.test(l.name)?1:2,L2=[...(d.lifts||[])].sort((a,b)=>key(a)-key(b)).map(l=>({...l,e:eff(l,d.at)})),one=n=>L2.find(l=>l.name===n)?.e[0]||'미확인',hr=l=>{const c=SC[l.name];return c?h2(c[0])+'~'+h2(c[1])+(l.name==='안누프리 점보 제1쿼드'?'<br>12/31은 23:00까지':''):'-'};
-$('live').innerHTML=`<div class="warn"><strong>안누프리 곤돌라 ${esc(one('안누프리 곤돌라'))}, 점보 제1쿼드 ${esc(one('안누프리 점보 제1쿼드'))}</strong>${d.note?`<p>${esc(d.note)}</p>`:''}</div><table><thead><tr><th>리프트</th><th>실시간 상태</th><th>운영 예정</th></tr></thead><tbody>${L2.map(l=>`<tr><td>${key(l)?esc(l.name):'<b>'+esc(l.name)+'</b>'}</td><td><b>${esc(l.e[0])}</b>${l.e[1]?`<br><small>${esc(l.e[1])}</small>`:''}</td><td>${hr(l)}</td></tr>`).join('')}</tbody></table><p class="s">대시보드 수집: ${esc(d.checked)}<br>공식 페이지 갱신: ${d.src?esc(kst(d.src))+' (적설 정보 기준)':'미확인'}<br>리프트별 갱신 시각은 공식 페이지에 나오지 않아요.</p>${d.snow?`<h3>적설 (그랜드 히라후 관측 기준)</h3><p>${esc(d.snow)}</p><p class="s">안누프리 관측값이 아니에요.</p>`:''}`;
+$('live').innerHTML=`<div class="warn"><strong>안누프리 곤돌라 ${esc(one('안누프리 곤돌라'))}, 점보 제1쿼드 ${esc(one('안누프리 점보 제1쿼드'))}</strong></div>${d.fail||old(d.at)?`<div class="warn">${d.fail?`<strong>${esc(d.fail)}</strong><p>아래는 마지막 정상 수집 정보예요.</p>`:''}${old(d.at)?`<strong>최신 정보 확인 필요</strong><p>수집한 지 ${ago(d.at)} 지났어요. 지금 상태와 다를 수 있어요.</p>`:''}<div class="lk">${A(ko(H),'공식 페이지 한국어',1)}${A(H,'원문')}</div></div>`:''}<table><thead><tr><th>리프트</th><th>운행 상태</th><th>운영 예정</th></tr></thead><tbody>${L2.map(l=>`<tr><td>${key(l)?esc(l.name):'<b>'+esc(l.name)+'</b>'}</td><td><b>${esc(l.e[0])}</b>${l.e[1]?`<br><small>${esc(l.e[1])}</small>`:''}</td><td>${hr(l)}</td></tr>`).join('')}</tbody></table><p class="s"><b>대시보드 수집 시각:</b> ${esc(kst(d.at))} (${ago(d.at)} 전)<br><b>공식 사이트 갱신 시각:</b> 적설 ${d.src?esc(kst(d.src)):'미확인'}, 리프트는 공식 페이지에 나오지 않음</p>${d.snow?`<h3>적설 (그랜드 히라후 관측 기준)</h3><p>${esc(d.snow)}</p><p class="s">안누프리 관측값이 아니에요.</p>`:''}`;
 if(d.weather?.length)$('wx').innerHTML=`<table><thead><tr><th>날짜</th><th>날씨</th><th>기온</th><th>바람</th></tr></thead><tbody>${d.weather.map(w=>`<tr><td><b>${esc(w.day)}</b></td><td>${esc(w.sky)}</td><td>${esc(w.temp)}</td><td>${esc(w.wind)}</td></tr>`).join('')}</tbody></table><p class="s">${esc(d.weatherAt||'')}</p>`;
+const hc=(d.courses||[]).map(c=>effC(c.state,d.at)),nO=hc.filter(x=>x==='열림').length,nK=hc.filter(x=>x==='열림'||x==='닫힘').length;
+$('slope').innerHTML=`<table><tbody><tr><td><b>안누프리</b></td><td>13개 중 7개 개방 공지, 6개 미확인<br><small>12/11 공지 기준, 실시간 정보 없음</small></td></tr><tr><td><b>히라후</b></td><td>${nK?`${hc.length}개 중 ${nO}개 열림`:esc(hc[0]||'미확인')}<br><small>공식 페이지, ${esc(kst(d.at))} 수집</small></td></tr></tbody></table>`;
 cst=Object.fromEntries((d.courses||[]).map(c=>[c.name,effC(c.state,d.at)]));cat=d.checked||'';drawC()},()=>{});
 wx();poll();setInterval(poll,3e5);setInterval(()=>store.doc('live/status').set(live).catch(()=>{}),6e4);document.addEventListener("visibilitychange",()=>{if(!document.hidden){wx();poll()}});
 })();
