@@ -1,0 +1,27 @@
+name: Update status
+on:
+  schedule:            # UTC, trip days only
+    - cron: '7,37 * 30,31 12 *'
+    - cron: '7,37 * 1,2 1 *'
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/update.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: status
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update.py
+      - name: Save to the data branch
+        run: |
+          [ -f status.json ] || exit 0
+          cp status.json /tmp/ && git checkout -q --orphan data-new && git rm -rfq --cached . && git clean -fdxq
+          cp /tmp/status.json . && git add status.json
+          git -c user.name=github-actions -c user.email=actions@users.noreply.github.com commit -qm "Update status"
+          git push -qf origin HEAD:data
