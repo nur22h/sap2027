@@ -7,8 +7,8 @@ NOW = dt.datetime.now(JST)
 UA = 'sap2027-trip-page (personal, every 30 min)'
 RAW = 'https://raw.githubusercontent.com/nur22h/sap2027/data/status.json'
 
-STATE = {'運行中': '운행 중', '減速運転': '감속 운행', '運行待ち': '운행 대기', '待機調査中': '점검 대기',
-         '運休/閉鎖中': '휴업', '運休': '휴업', '閉鎖中': '휴업', '本日営業終了': '영업 종료'}
+STATE = {'運行中': '운행 중', '減速運転': '감속 운행', '運行待ち': '운행 대기', '待機調査中': '운행 대기',
+         '運休/閉鎖中': '운휴/폐쇄', '運休': '일시 운휴', '閉鎖中': '폐쇄', '本日営業終了': '당일 영업 종료'}
 LIFT = {'アンヌプリゴンドラ': '안누프리 곤돌라', 'ジャンボ第1クワッド': '안누프리 점보 제1쿼드',
         'ドリーム第1クワッド': '안누프리 드림 제1쿼드', 'ジャンボ第2ペア': '안누프리 점보 제2페어',
         'ジャンボ第3ペア': '안누프리 점보 제3페어', 'ジャンボ第4ペア': '안누프리 점보 제4페어',
@@ -48,13 +48,13 @@ def resort():
             ko = LIFT.get(name)
             if ko and ko not in seen:
                 seen.add(ko)
-                lifts.append({'name': ko, 'state': STATE.get(state.strip(), state.strip())})
+                lifts.append({'name': ko, 'state': STATE.get(state.strip(), '미확인'), 'raw': state.strip(), 'code': code})
         else:
             name = re.sub(r'^\d+\.\s*', '', alt)
             ko = COURSE.get(name) or COURSE.get(re.sub('コース$', '', name))
             if ko:
-                state = '닫힘' if code == 'CLS' else '열림' if code.upper().startswith('OP') else f'확인 필요({code})'
-                courses.append({'name': ko, 'state': state})
+                state = '닫힘' if code == 'CLS' else '열림' if code.upper().startswith('OP') else '미확인'
+                courses.append({'name': ko, 'state': state, 'code': code})
     if len(lifts) < 10 or len(courses) < 15:
         raise ValueError(f'page layout changed: {len(lifts)} lifts, {len(courses)} courses')
     cm = re.findall(r'data-snow-cm="(\d+)"', s)
@@ -63,9 +63,9 @@ def resort():
     out = {'lifts': lifts, 'courses': courses, 'at': NOW.isoformat()}
     if len(cm) >= 3 and at:
         d = dt.datetime.fromisoformat(at.group(1))
+        out['src'] = d.isoformat() if d.tzinfo else d.replace(tzinfo=JST).isoformat()
         quality = nfkc(q.group(1)) if q else ''
-        out['snow'] = (f'24시간 신설 {cm[0]}cm, 정상 {cm[1]}cm, 하단 {cm[2]}cm, {QUALITY.get(quality, quality)} '
-                       f'(공식 {d.month}/{d.day} {d:%H:%M})')
+        out['snow'] = (f'24시간 신설 {cm[0]}cm, 정상 {cm[1]}cm, 하단 {cm[2]}cm, {QUALITY.get(quality, quality)}')
     return out
 
 
