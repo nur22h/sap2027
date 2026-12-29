@@ -1,0 +1,42 @@
+== warning/data/r8/016000.json 200
+[{"controlDatetime":"2026-11-18T18:53:37Z","reportDatetime":"2026-11-19T03:53:00+09:00","infoType":"発表","publishingOffice":"札幌管区気象台","headlineText":"注意報を解除します。","warning":{"class10Items":[{"areaCode":"016010","kinds":[{"code":"10","status":"解除"}]},{"areaCode":"016020","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"016030","kinds":[{"status":"発表警報・注意報はなし"}]}],"class20Items":[{"areaCode":"0110000","kinds":[{"code":"10","status":"解除"}]},{"areaCode":"0120300","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0120900","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0121000","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0121500","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0121600","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0121700","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0121800","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0122200","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0122400","kinds":
+== warning/data/warning_r8/016000.json 404
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <meta name="Author" content="気象庁 Japan Meteorological Agency"/>
+    <style type="text/css">
+      body {background-color: #FFFFFF;}
+      
+      :host,html {
+          line-height: 1.5;
+          font-family: ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;
+          font-feature-settings: normal;
+      }
+      
+      a { text-decoration-line: underline; }
+      a { color: black;}
+      
+      p {font-size: 20px; color: black;}
+      
+      .flex {display: flex; }
+      .items-center {align-items: center;}
+      .h-20 {height: 5rem;}
+      .px-6 {padding-left: 1.5rem;padding-right: 1.5rem;}
+      .px-10 {padding-left: 2.5rem;padding-right: 2.5rem;}
+      .pb-10 {padding-bottom: 2.5rem}
+      .text-std-32B-5,.text-std-45B-4 {letter-spacing: .02em;font-weight: 700;}
+      .mt-8 {margin-top: 2rem;}
+    </style>
+    <title>404｜気象庁</title>
+ 
+== warning/data/warning/map.json 200
+[{"reportDatetime":"2026-05-28T09:48:00+09:00","areaTypes":[{"areas":[{"code":"011000","warnings":[{"code":"14","status":"発表"},{"code":"15","status":"継続"},{"code":"20","status":"継続"}]}]},{"areas":[{"code":"0121400","warnings":[{"code":"14","status":"発表"},{"code":"15","status":"継続"},{"code":"20","status":"継続"}]},{"code":"0151100","warnings":[{"code":"14","status":"発表"},{"code":"15","status":"継続"},{"code":"20","status":"継続"}]},{"code":"0151200","warnings":[{"code":"14","status":"発表"},{"code":"20","status":"継続"}]},{"code":"0151300","warnings":[{"code":"14","status":"発表"},{"code":"20","status":"継続"}]},{"code":"0151400","warnings":[{"code":"14","status":"発表"},{"code":"20","status":"継続"}]},{"code":"0151600","warnings":[{"code":"14","status":"発表"},{"code":"20","status":"継続"}]},{"code":"0151700","warnings":[{"code":"14","status":"発表"},{"code":"15","status":"継続"},{"code":"20","status":"継続"}]},{"code":"0151800","warnings":[{"code":"14","status":"発表"},{"code":"15","status":"継続"},{"code":"20","status":"継続"}]},{"code":"0151900","warnings":[{"code":"14","status":"発表"},{"code":"15","status":"継続"},{
+== warning/data/r8/map.json 200
+[{"controlDatetime":"2026-09-29T01:10:58Z","reportDatetime":"2026-09-29T10:10:00+09:00","infoType":"発表","publishingOffice":"稚内地方気象台","headlineText":"注意報を解除します。","warning":{"class10Items":[{"areaCode":"011000","kinds":[{"code":"10","status":"解除"}]}],"class20Items":[{"areaCode":"0121400","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0151100","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0151200","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0151300","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0151400","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0151600","kinds":[{"code":"10","status":"解除"}]},{"areaCode":"0151700","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0151800","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0151900","kinds":[{"status":"発表警報・注意報はなし"}]},{"areaCode":"0152000","kinds":[{"status":"発表警報・注意報はなし"}]}]},"dataTypeCode":"VPWW55"},{"controlDatetime":"2026-10-30T19:02:52Z","reportDatetime":"2026-10-31T04:02:00+0
+== forecast/data/overview_forecast/016000.json 200
+{"publishingOffice":"札幌管区気象台","reportDatetime":"2026-12-29T16:36:00+09:00","targetArea":"石狩・空知・後志地方","headlineText":"","text":"　北海道付近は、３０日にかけて西高東低の気圧配置が続き、気圧の傾きが大きいでしょう。\n\n　石狩・空知・後志地方の２９日１５時の天気は、曇りまたは雪となっています。\n\n　２９日夜は、曇り時々雪でしょう。\n\n　３０日は、曇り時々雪の見込みです。\n\n　海の波の高さは、２９日夜は２メートルのち２．５メートルとやや高いでしょう。３０日は３メートルと高く、のち２メートルの見込みです。"}

@@ -1,0 +1,5 @@
+src="../common/lib/jquery.min.js"
+src="../common/lib/leaflet.js"
+href="#area_type=offices&area_code="
+href="#area_type=centers&area_code="
+src="//www.jma.go.jp/bosai/ad/js/KST_specificAd_script_afterExecute_writeActionOnly.min.js"
