@@ -7,7 +7,7 @@ NOW = dt.datetime.now(JST)
 UA = 'sap2027-trip-page (personal, every 30 min)'
 RAW = 'https://raw.githubusercontent.com/nur22h/sap2027/data/status.json'
 
-STATE = {'運行中': '운행 중', '減速運転': '감속 운행', '運行待ち': '운행 대기', '待機調査中': '운행 대기',
+STATE = {'運行中': '운행 중', '減速運転': '감속 운행', '運行待ち': '운행 대기', '待機調査中': '운행 대기', '待機調整中': '운행 대기',
          '運休/閉鎖中': '운휴/폐쇄', '運休': '일시 운휴', '閉鎖中': '폐쇄', '本日営業終了': '당일 영업 종료'}
 LIFT = {'アンヌプリゴンドラ': '안누프리 곤돌라', 'ジャンボ第1クワッド': '안누프리 점보 제1쿼드',
         'ドリーム第1クワッド': '안누프리 드림 제1쿼드', 'ジャンボ第2ペア': '안누프리 점보 제2페어',
@@ -48,7 +48,7 @@ def resort():
             ko = LIFT.get(name)
             if ko and ko not in seen:
                 seen.add(ko)
-                lifts.append({'name': ko, 'state': STATE.get(state.strip(), '미확인'), 'raw': state.strip(), 'code': code})
+                lifts.append({'name': ko, 'state': STATE.get(state.strip()) or {'OPA': '운행 중', 'OTS': '운행 대기', 'OSA': '감속 운행'}.get(code, '미확인'), 'raw': state.strip(), 'code': code})
         else:
             name = re.sub(r'^\d+\.\s*', '', alt)
             ko = COURSE.get(name) or COURSE.get(re.sub('コース$', '', name))
